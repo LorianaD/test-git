@@ -1,0 +1,23 @@
+# 1. Crée un nouveau fichier
+echo "ligne 1" > test.txt
+
+# 2. Ajoute au staging
+git add test.txt
+
+# 3. Vérifie le statut
+git status
+# ➜ Tu verras "new file: test.txt"
+
+# 4. Annule l'ajout au staging :
+git reset test.txt
+
+# 5. Re-vérifie :
+git status
+# ➜ Maintenant "test.txt" est dans "Changes not staged for commit"
+
+# 6. Et si tu veux annuler les modifications :
+git restore test.txt
+
+# 7. git status à nouveau
+git status
+# ➜ "working tree clean"
